@@ -1,0 +1,2 @@
+# A random BMP file for you and the family
+BMPs are weird to make, so I make this for you. If you actully wanna get some use of it, grab the struct and void things and put it in a header. It's like stb_image_write, without the rest of the other cool picture types to write tooo
